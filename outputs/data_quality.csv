@@ -1,0 +1,8 @@
+,rows,revenue
+kept: cancellations,17641.0,-713009.65
+kept: sales,788187.0,17124926.23
+missing customer ID,227090.0,2568212.05
+non-product code,5992.0,-70366.51
+sheet overlap,22523.0,377488.45
+zero or negative price,5938.0,0.0
+TOTAL (= raw),1067371.0,19287250.57
