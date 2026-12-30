@@ -44,3 +44,7 @@ The recency baseline is a one-feature logistic fit, so it has probabilities for 
 - Spend is GBP and cost is USD; no conversion applied.
 - Profit assumes a fixed save rate and no effect on customers who would have stayed.
 - One test window for profit; no confidence interval.
+
+
+  ##APPLICATION
+  https://retail-retention-ddpvnkevtazqwnk3ge2hgq.streamlit.app/
